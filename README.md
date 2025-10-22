@@ -1,16 +1,11 @@
-# shopping_list
+# Flutter Shopping List App
 
-A new Flutter project.
+This app incorporates most aspects of previous projects, namely page navigation and state management, and adds local persistent user data storage to keep list data between sessions. Initial backend was developed with SQLite, but then modified to use the [Hive](https://pub.dev/documentation/hive/latest/) package for better cross-platform integration (specifically web, for the demo).
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Skills
+- **Hive Package** backend database integration
+- **Logging** to help with debugging and track program execution
+- Use of **Forms** and **Form Validators** to handle user input
+- Managing **Screen Stack** to allow users to navigate between different screens
+- **State Management** using stateful widgets.
+- Hosted with **Firebase**
